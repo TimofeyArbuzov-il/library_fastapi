@@ -1,182 +1,182 @@
 [
-   {
-      "id": 1,
-      "title": "Мастер и Маргарита",
-      "author": "Михаил Булгаков",
-      "year": 1967,
-      "genre": "Роман",
-      "available": true,
-      "copies": 5,
-      "translator": null,
-      "publisher": {
-         "name": "Эксмо",
-         "city": "Москва"
-      },
-      "tags": [
-         "классика",
-         "литература"
-      ]
-   },
-   {
-      "id": 2,
-      "title": "Преступление и наказание",
-      "author": "Федор Достоевский",
-      "year": 1866,
-      "genre": "Роман",
-      "available": true,
-      "copies": 3,
-      "translator": null,
-      "publisher": {
-         "name": "Азбука",
-         "city": "Санкт-Петербург"
-      },
-      "tags": [
-         "классика",
-         "драма"
-      ]
-   },
-   {
-      "id": 3,
-      "title": "Война и мир",
-      "author": "Лев Толстой",
-      "year": 1869,
-      "genre": "Роман-эпопея",
-      "available": false,
-      "copies": 0,
-      "translator": null,
-      "publisher": {
-         "name": "Просвещение",
-         "city": "Москва"
-      },
-      "tags": [
-         "история",
-         "классика"
-      ]
-   },
-   {
-      "id": 4,
-      "title": "Евгений Онегин",
-      "author": "Александр Пушкин",
-      "year": 1833,
-      "genre": "Роман в стихах",
-      "available": true,
-      "copies": 4,
-      "translator": null,
-      "publisher": {
-         "name": "Детская литература",
-         "city": "Москва"
-      },
-      "tags": [
-         "поэзия",
-         "классика"
-      ]
-   },
-   {
-      "id": 5,
-      "title": "Зелёная лампа",
-      "author": "Александр Грин",
-      "year": 1930,
-      "genre": "Рассказ",
-      "available": true,
-      "copies": 3,
-      "translator": null,
-      "publisher": {
-         "name": "Эксмо",
-         "city": "Москва"
-      },
-      "tags": [
-         "классика",
-         "философия"
-      ]
-   },
-   {
-      "id": 6,
-      "title": "Свеча горела",
-      "author": "Майк Гелприн",
-      "year": 2011,
-      "genre": "Рассказ",
-      "available": true,
-      "copies": 2,
-      "translator": null,
-      "publisher": {
-         "name": "АСТ",
-         "city": "Москва"
-      },
-      "tags": [
-         "фантастика",
-         "философия"
-      ]
-   },
-   {
-      "id": 7,
-      "title": "Кнопка, кнопка",
-      "author": "Ричард Мэтисон",
-      "year": 1970,
-      "genre": "Рассказ",
-      "available": true,
-      "copies": 4,
-      "translator": null,
-      "publisher": {
-         "name": "АСТ",
-         "city": "Москва"
-      },
-      "tags": [
-         "фантастика",
-         "психология"
-      ]
-   },
-   {
-      "id": 8,
-      "title": "Чудесный доктор",
-      "author": "Александр Куприн",
-      "year": 1897,
-      "genre": "Рассказ",
-      "available": true,
-      "copies": 5,
-      "translator": null,
-      "publisher": {
-         "name": "Азбука",
-         "city": "Санкт-Петербург"
-      },
-      "tags": [
-         "классика",
-         "доброта"
-      ]
-   },
-   {
-      "id": 9,
-      "title": "Господин из Сан-Франциско",
-      "author": "Иван Бунин",
-      "year": 1915,
-      "genre": "Рассказ",
-      "available": false,
-      "copies": 0,
-      "translator": null,
-      "publisher": {
-         "name": "Эксмо",
-         "city": "Москва"
-      },
-      "tags": [
-         "классика",
-         "философия"
-      ]
-   },
-   {
-      "id": 10,
-      "title": "Гарри Поттер и философский камень",
-      "author": "Джоан Роулинг",
-      "year": 1997,
-      "genre": "Фэнтези",
-      "available": true,
-      "copies": 7,
-      "translator": "Игорь Оранский",
-      "publisher": {
-         "name": "Росмэн",
-         "city": "Москва"
-      },
-      "tags": [
-         "фэнтези",
-         "приключения"
-      ]
-   }
+    {
+        "id": 1,
+        "title": "Мастер и Маргарита",
+        "author": "Михаил Булгаков",
+        "year": 1967,
+        "genre": "Роман",
+        "available": true,
+        "copies": 5,
+        "translator": null,
+        "publisher": {
+            "name": "Эксмо",
+            "city": "Москва"
+        },
+        "tags": [
+            "классика",
+            "литература"
+        ]
+    },
+    {
+        "id": 2,
+        "title": "Преступление и наказание",
+        "author": "Федор Достоевский",
+        "year": 1866,
+        "genre": "Роман",
+        "available": true,
+        "copies": 3,
+        "translator": null,
+        "publisher": {
+            "name": "Азбука",
+            "city": "Санкт-Петербург"
+        },
+        "tags": [
+            "классика",
+            "драма"
+        ]
+    },
+    {
+        "id": 3,
+        "title": "Война и мир",
+        "author": "Лев Толстой",
+        "year": 1869,
+        "genre": "Роман-эпопея",
+        "available": false,
+        "copies": 0,
+        "translator": null,
+        "publisher": {
+            "name": "Просвещение",
+            "city": "Москва"
+        },
+        "tags": [
+            "история",
+            "классика"
+        ]
+    },
+    {
+        "id": 4,
+        "title": "Евгений Онегин",
+        "author": "Александр Пушкин",
+        "year": 1833,
+        "genre": "Роман в стихах",
+        "available": true,
+        "copies": 4,
+        "translator": null,
+        "publisher": {
+            "name": "Детская литература",
+            "city": "Москва"
+        },
+        "tags": [
+            "поэзия",
+            "классика"
+        ]
+    },
+    {
+        "id": 5,
+        "title": "Зелёная лампа",
+        "author": "Александр Грин",
+        "year": 1930,
+        "genre": "Рассказ",
+        "available": true,
+        "copies": 3,
+        "translator": null,
+        "publisher": {
+            "name": "Эксмо",
+            "city": "Москва"
+        },
+        "tags": [
+            "классика",
+            "философия"
+        ]
+    },
+    {
+        "id": 6,
+        "title": "Свеча горела",
+        "author": "Майк Гелприн",
+        "year": 2011,
+        "genre": "Рассказ",
+        "available": true,
+        "copies": 2,
+        "translator": null,
+        "publisher": {
+            "name": "АСТ",
+            "city": "Москва"
+        },
+        "tags": [
+            "фантастика",
+            "философия"
+        ]
+    },
+    {
+        "id": 7,
+        "title": "Кнопка, кнопка",
+        "author": "Ричард Мэтисон",
+        "year": 1970,
+        "genre": "Рассказ",
+        "available": true,
+        "copies": 4,
+        "translator": null,
+        "publisher": {
+            "name": "АСТ",
+            "city": "Москва"
+        },
+        "tags": [
+            "фантастика",
+            "психология"
+        ]
+    },
+    {
+        "id": 8,
+        "title": "Чудесный доктор",
+        "author": "Александр Куприн",
+        "year": 1897,
+        "genre": "Рассказ",
+        "available": true,
+        "copies": 5,
+        "translator": null,
+        "publisher": {
+            "name": "Азбука",
+            "city": "Санкт-Петербург"
+        },
+        "tags": [
+            "классика",
+            "доброта"
+        ]
+    },
+    {
+        "id": 9,
+        "title": "Господин из Сан-Франциско",
+        "author": "Иван Бунин",
+        "year": 1915,
+        "genre": "Рассказ",
+        "available": false,
+        "copies": 0,
+        "translator": null,
+        "publisher": {
+            "name": "Эксмо",
+            "city": "Москва"
+        },
+        "tags": [
+            "классика",
+            "философия"
+        ]
+    },
+    {
+        "id": 10,
+        "title": "Гарри Поттер и философский камень",
+        "author": "Джоан Роулинг",
+        "year": 1997,
+        "genre": "Фэнтези",
+        "available": true,
+        "copies": 7,
+        "translator": "Игорь Оранский",
+        "publisher": {
+            "name": "Росмэн",
+            "city": "Москва"
+        },
+        "tags": [
+            "фэнтези",
+            "приключения"
+        ]
+    }
 ]
